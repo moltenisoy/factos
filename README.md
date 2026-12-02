@@ -23,6 +23,7 @@ A comprehensive Windows optimization tool with ALL optimizations from the origin
 - Administrator privileges
 - Python 3.7 or higher
 - PyQt5
+- pywin32 (win32api, win32security)
 
 ## File Structure (Flat - Single Directory)
 
